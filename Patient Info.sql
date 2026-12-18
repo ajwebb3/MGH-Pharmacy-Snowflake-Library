@@ -8,7 +8,7 @@ SELECT DISTINCT t1.pat_id,
 				t1.HOSP_DISCHRG_TIME, 
 				DATEDIFF(year, t2.birth_date, t1.HOSP_ADMSN_TIME) as AgeNBR, 
 				t1.height,
-				t1.weight,
+				ROUND(t1.weight*0.0283495, 1) as weight_kg,
 				t2.sex_c, 
 				t5.name as PATIENT_RACE,
 				t4.LINE as RACE_LINE_NM
